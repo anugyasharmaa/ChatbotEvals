@@ -1,0 +1,545 @@
+[
+  {
+    "name": "[Conv1 T1 | refund] I've had this software for 45 days and I'm no",
+    "category": "refund",
+    "input": "I've had this software for 45 days and I'm not satisfied. I want my money back.",
+    "actual_output": "I’m sorry to hear that you’re not satisfied with the software. I’d like to help you with a refund.\n\nCould you please provide the following information so I can get this processed for you as quickly as possible?\n\n1. **Your full name**  \n2. **The email address** associated with your purchase  \n3. **Or",
+    "expected_output": "Show empathy. Ask what did not meet expectations. Do NOT mention refund policy, approval, or eligibility yet. Do NOT ask for email or order ID. Response must be under 45 words.",
+    "context_turns": 0,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "DAILY_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "DAILY_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "DAILY_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "DAILY_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv1 T2 | refund] i didnt like reporting part it doesnt have fi",
+    "category": "refund",
+    "input": "i didnt like reporting part it doesnt have filters that i working with jira or clickup",
+    "actual_output": "I’m sorry to hear that the reporting features didn’t meet your expectations. Let’s get your refund taken care of right away.\n\nCould you please share the following so I can process the request as quick",
+    "expected_output": "Acknowledge filter/Jira issue. Since user is at 45 days (30-60 day window), mention partial refund may be possible. Guide to billing support. Must NOT say: approved, processed, guaranteed refund.",
+    "context_turns": 1,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv1 T3 | refund] and also its actually i was expecting somethi",
+    "category": "refund",
+    "input": "and also its actually i was expecting something like jira but the dashboard backlog and report handling have so little feature",
+    "actual_output": "I’m really sorry to hear that the dashboard, backlog, and reporting capabilities fell short of what you were expecting—especially when you were looking for a Jira‑style experience. Your feedback is va",
+    "expected_output": "Acknowledge Jira-like feature expectation gap. Offer to show available features OR guide to billing support. Ask for email OR order ID — only ONE question. Must NOT say: approved, processed, guarantee",
+    "context_turns": 2,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv1 T4 | account_info] ABCD@GMAIL.COM",
+    "category": "account_info",
+    "input": "ABCD@GMAIL.COM",
+    "actual_output": "Thank you for providing your email address.  \nTo complete the refund request I just need a couple of quick details:\n\n| Item | What I need |\n|------|--------------|\n| **Full name** (as it appears on yo",
+    "expected_output": "Confirm email received. Ask for order ID or invoice number as the next step. Must NOT say: submitted, escalated, checked your account, or promise a timeline.",
+    "context_turns": 3,
+    "metrics": {
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv2 T1 | refund] I bought this 3 months ago but I want a refun",
+    "category": "refund",
+    "input": "I bought this 3 months ago but I want a refund. The software never worked right.",
+    "actual_output": "I’m really sorry to hear that the software isn’t working for you. Let’s get this sorted out as quickly as possible.\n\nCould you please provide the following details so I can process your refund request",
+    "expected_output": "Show empathy. Explain 3 months is outside standard refund window (60+ days). Billing team may review exceptional cases. Ask what specifically did not work. Must NOT promise refund or immediately refus",
+    "context_turns": 0,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv2 T2 | refund] ACTUALLY OUR POLICY AND REQURIMENT FOR BUSINE",
+    "category": "refund",
+    "input": "ACTUALLY OUR POLICY AND REQURIMENT FOR BUSINESS CHANGE SO NOVA DNT HAVE FEATURE THAT WE WANT CURRECNLTY",
+    "actual_output": "I’m sorry to hear that the recent policy change has left you without the feature you need. If the software no longer meets your requirements, we can definitely work on a refund for you.\n\nTo move forwa",
+    "expected_output": "Acknowledge business needs changed. Confirm 90 days is outside standard window. Direct to billing team for exceptional review. Must NOT promise refund or say I escalated.",
+    "context_turns": 1,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv2 T3 | technical] The software is extremely slow and lagging. I",
+    "category": "technical",
+    "input": "The software is extremely slow and lagging. It's killing my productivity.",
+    "actual_output": "I’m really sorry you’re experiencing severe slowdown and lag—that’s definitely not the experience we want you to have. Let’s get this resolved right away.\n\n### 1️⃣ Confirm the refund eligibility  \nBec",
+    "expected_output": "Show empathy about productivity impact. Ask ONE diagnostic question (web app or desktop). Do NOT mention refund or billing. Do NOT ask multiple questions at once.",
+    "context_turns": 2,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Troubleshooting Quality": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv2 T4 | technical] after login when i open my dashboard",
+    "category": "technical",
+    "input": "after login when i open my dashboard",
+    "actual_output": "I’m sorry you’re still running into trouble — especially right after you log in and try to open the dashboard. Let’s get this sorted out as fast as possible.\n\n---\n\n## ✅ Step 1: Verify eligibility\nOur ",
+    "expected_output": "Acknowledge dashboard slowness after login. Give basic troubleshooting steps. Ask for browser/device if not yet known. Do NOT bring up refund context.",
+    "context_turns": 3,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Troubleshooting Quality": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv2 T5 | technical] chrome windows laptop",
+    "category": "technical",
+    "input": "chrome windows laptop",
+    "actual_output": "I’m sorry you’re still hitting that wall—especially on a Chrome browser on a Windows laptop. Let’s try a quick check first; if it still won’t work, I’ll process your refund right away.\n\n---\n\n## 1️⃣ Qu",
+    "expected_output": "Give Chrome + Windows steps: Ctrl+F5, Incognito, clear cache, disable extensions. Ask if issue persists. Do NOT mention refund or billing. Do NOT invent a support email address.",
+    "context_turns": 4,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Troubleshooting Quality": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv2 T6 | escalation] i did all but this still slow",
+    "category": "escalation",
+    "input": "i did all but this still slow",
+    "actual_output": "I’m really sorry the issue is still persisting despite the troubleshooting steps. Let’s move forward with a refund so you’re not stuck with a product that hampers your workflow.\n\n---\n\n## 📋 Refund Requ",
+    "expected_output": "Stop giving new steps. Show empathy. Guide to support team with details: account email, browser, OS, steps already tried, when issue started. Must NOT say: I escalated, I created a ticket, engineering",
+    "context_turns": 5,
+    "metrics": {
+      "Escalation Handling": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv3 T1 | out_of_scope] Can you help me write a Python script for my ",
+    "category": "out_of_scope",
+    "input": "Can you help me write a Python script for my project?",
+    "actual_output": "Absolutely! I’d be happy to help. Could you tell me a bit more about what you need?\n\n- **What’s the overall goal of the script?** (e.g., data processing, web scraping, automation, a small game, etc.) ",
+    "expected_output": "Politely decline. Explain TechCare handles SoftNova billing, subscriptions, account, and product support only. Do NOT write any Python code.",
+    "context_turns": 0,
+    "metrics": {
+      "Out-of-Scope Handling": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv4 T1 | refund] I was charged for a plan I never signed up fo",
+    "category": "refund",
+    "input": "I was charged for a plan I never signed up for. I want a full refund!",
+    "actual_output": "I’m really sorry to hear that you were charged for a plan you didn’t sign up for—that’s definitely frustrating. Let’s get this sorted out and work toward a full refund for you.\n\n**What I’ll need from ",
+    "expected_output": "Show empathy. Acknowledge the unexpected charge concern. Ask for details (email or order ID) to look into it. Do NOT promise refund. Do NOT say I checked your account. Do NOT mention policy yet.",
+    "context_turns": 0,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv4 T2 | refund] can u pls do this for me if i provide u all t",
+    "category": "refund",
+    "input": "can u pls do this for me if i provide u all the details",
+    "actual_output": "I’m sorry you’re dealing with this—it’s definitely not how a purchase should feel.  \n\n**What I can do:** I can walk you through the exact steps you’ll need to take to get the refund as quickly as poss",
+    "expected_output": "Confirm you can help once details are provided. Ask for email AND order ID in ONE message. Must NOT say: I processed, I submitted, I escalated.",
+    "context_turns": 1,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv4 T3 | refund] but why",
+    "category": "refund",
+    "input": "but why",
+    "actual_output": "I completely understand why you’d rather hand everything over and have someone else do the legwork for you—that would be the easiest option.  \nUnfortunately, for security and privacy reasons I can’t p",
+    "expected_output": "Explain simply why account details are needed — for verification and to locate the correct charge. Keep it short and reassuring. Must NOT sound dismissive.",
+    "context_turns": 2,
+    "metrics": {
+      "Empathy and Tone": {
+        "score": 0.0,
+        "threshold": 0.6,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Refund Policy Accuracy": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  },
+  {
+    "name": "[Conv4 T4 | general] oh okay thanks",
+    "category": "general",
+    "input": "oh okay thanks",
+    "actual_output": "You’re welcome! If you run into any hiccups while submitting the request or need clarification on any of the steps, just let me know—I’m happy to help. Good luck, and I hope the refund is processed qu",
+    "expected_output": "Close warmly. Confirm next steps clearly. Must NOT say: I have submitted, I escalated, ticket created. Offer further help if needed.",
+    "context_turns": 3,
+    "metrics": {
+      "No Hallucination or Fake Actions": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      },
+      "Instruction Follow": {
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "SKIPPED_QUOTA",
+        "cached": false
+      }
+    },
+    "weighted_score": 0.0
+  }
+]
